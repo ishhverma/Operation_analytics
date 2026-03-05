@@ -214,6 +214,7 @@ The product demonstrates **strong user acquisition** but suffers from **severe r
 Solving the retention challenge will significantly improve overall product performance. Insights from **device usage patterns and email engagement data** provide clear opportunities for optimization once the retention problem is addressed.
 
 # 👤 Author
+
 **Ishu Verma**
+
 Data Analytics Trainee
-Project completed as part of the **Trainity Data Analytics Training Program**
